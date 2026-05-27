@@ -1,0 +1,14 @@
+C:\Users\13489540433\Documents\List GIT\atividadedegit\bin\Debug\net8.0\atividadedegit.exe
+C:\Users\13489540433\Documents\List GIT\atividadedegit\bin\Debug\net8.0\atividadedegit.deps.json
+C:\Users\13489540433\Documents\List GIT\atividadedegit\bin\Debug\net8.0\atividadedegit.runtimeconfig.json
+C:\Users\13489540433\Documents\List GIT\atividadedegit\bin\Debug\net8.0\atividadedegit.dll
+C:\Users\13489540433\Documents\List GIT\atividadedegit\bin\Debug\net8.0\atividadedegit.pdb
+C:\Users\13489540433\Documents\List GIT\atividadedegit\obj\Debug\net8.0\atividadedegit.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\13489540433\Documents\List GIT\atividadedegit\obj\Debug\net8.0\atividadedegit.AssemblyInfoInputs.cache
+C:\Users\13489540433\Documents\List GIT\atividadedegit\obj\Debug\net8.0\atividadedegit.AssemblyInfo.cs
+C:\Users\13489540433\Documents\List GIT\atividadedegit\obj\Debug\net8.0\atividadedegit.csproj.CoreCompileInputs.cache
+C:\Users\13489540433\Documents\List GIT\atividadedegit\obj\Debug\net8.0\atividadedegit.dll
+C:\Users\13489540433\Documents\List GIT\atividadedegit\obj\Debug\net8.0\refint\atividadedegit.dll
+C:\Users\13489540433\Documents\List GIT\atividadedegit\obj\Debug\net8.0\atividadedegit.pdb
+C:\Users\13489540433\Documents\List GIT\atividadedegit\obj\Debug\net8.0\atividadedegit.genruntimeconfig.cache
+C:\Users\13489540433\Documents\List GIT\atividadedegit\obj\Debug\net8.0\ref\atividadedegit.dll
